@@ -1,0 +1,5 @@
+version=1
+title=sayciallo
+description=Say Ciallo when calling out! Both voices use the same sound, and zombies can still hear you.
+tags=Build 42;Sound;Multiplayer
+visibility=public

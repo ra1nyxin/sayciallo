@@ -1,0 +1,15 @@
+module Base
+{
+    sound VoiceMaleShoutHey { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceFemaleShoutHey { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceMaleShoutMegaphoneHey { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceFemaleShoutMegaphoneHey { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceMaleWhisperHey { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceFemaleWhisperHey { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceMaleWhisperPsst { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceFemaleWhisperPsst { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceMaleWhisperMegaphoneHey { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceFemaleWhisperMegaphoneHey { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceMaleWhisperMegaphonePsst { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+    sound VoiceFemaleWhisperMegaphonePsst { category = Player, clip { file = media/sound/sayciallo/sayciallo.ogg, distanceMax = 150, } }
+}
